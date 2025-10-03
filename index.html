@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+  
+  <div id="app">
+    <!-- Components will be included here -->
+    <div id="navbar"></div>
+    <div id="hero"></div>
+    <div id="about"></div>
+    <div id="process"></div>
+    <div id="projects"></div>
+    <div id="skills"></div>
+    
+
+<div id="testimonials"></div>
+<div id="cta"></div>
+
+    <div id="footer"></div>
+  </div>
+  <script src="script.js"></script>
+
+  <!-- Swiper CSS (head) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<!-- ... your page HTML ... -->
+
+<!-- Swiper JS (place before init) -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  // Wait for DOM so everything is present
+  document.addEventListener('DOMContentLoaded', function () {
+    // If you have multiple initializations elsewhere, avoid duplicating
+    if (typeof Swiper === 'undefined') {
+      console.error('Swiper is not loaded. Check the Swiper script include.');
+      return;
+    }
+
+    const swiper = new Swiper('.testimonial-slider', {
+      loop: true,
+      autoplay: { delay: 4200, disableOnInteraction: false },
+      pagination: { el: '.swiper-pagination', clickable: true },
+      navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+      slidesPerView: 1,
+      spaceBetween: 20,
+      breakpoints: {
+        768: { slidesPerView: 1 },
+        1024: { slidesPerView: 1 }
+      }
+    });
+  });
+</script>
+
+
+</body>
+</html>
